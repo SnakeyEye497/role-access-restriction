@@ -1,0 +1,29 @@
+{
+  "name": "rtcamp-role-access-restriction",
+  "version": "1.0.0",
+  "description": "Professional WordPress plugin for role-based access control",
+  "main": "rtcamp-role-access-restriction.php",
+  "scripts": {
+    "lint:php": "phpcs --standard=WordPress rtcamp-role-access-restriction.php",
+    "format:php": "phpcbf --standard=WordPress rtcamp-role-access-restriction.php"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rtcamp/role-access-restriction"
+  },
+  "keywords": [
+    "wordpress",
+    "plugin",
+    "access-control",
+    "role-based",
+    "security",
+    "rtcamp"
+  ],
+  "author": "rtCamp",
+  "license": "GPL-2.0-or-later",
+  "devDependencies": {},
+  "engines": {
+    "php": ">=7.2",
+    "wordpress": ">=5.0"
+  }
+}
